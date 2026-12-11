@@ -1,11 +1,11 @@
 # Template file for 'hyprgraphics'
 pkgname=hyprgraphics
 version=0.8.0
-revision=1
+revision=2
 build_style=cmake
 configure_args="--no-warn-unused-cli -DCMAKE_BUILD_TYPE:STRING=Release -DCMAKE_INSTALL_PREFIX:PATH=/usr"
 hostmakedepends="cmake pkgconf"
-makedepends="cairo-devel pango-devel file-devel hyprutils
+makedepends="cairo-devel pango-devel file-devel giflib-devel hyprutils
  libdrm-devel libglvnd-devel libjpeg-turbo-devel libjxl-devel libpng-devel
  libspng librsvg-devel libwebp-devel pixman-devel"
 # hyprgraphics.pc lists these in Requires and Requires.private; pkg-config fails for consumers without them.
